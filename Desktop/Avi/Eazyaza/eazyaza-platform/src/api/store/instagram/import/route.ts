@@ -1,14 +1,13 @@
 import type {
   MedusaRequest,
   MedusaResponse,
-} from "@medusajs/medusa"
-import { ContainerRegistrationKeys } from "@medusajs/medusa"
+} from "@medusajs/framework/http"
 
 export const POST = async (
   req: MedusaRequest,
   res: MedusaResponse
 ) => {
-  const query = req.scope.resolve(ContainerRegistrationKeys.QUERY)
+  // const query = req.scope.resolve("query") // Will implement when needed
 
   try {
     const { username, storeId } = req.body as { username: string; storeId: string }

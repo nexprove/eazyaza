@@ -1,7 +1,7 @@
 import type {
   MedusaRequest,
   MedusaResponse,
-} from "@medusajs/medusa"
+} from "@medusajs/framework/http"
 import { otpStore } from "../../../../lib/otp-store"
 
 export const POST = async (
